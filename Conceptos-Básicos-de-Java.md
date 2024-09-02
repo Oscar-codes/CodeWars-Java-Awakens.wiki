@@ -9,7 +9,7 @@ Los conceptos básicos de Java son fundamentales para entender y desarrollar apl
 * Clases y Métodos: En Java, todo el código se organiza dentro de clases. Una clase es como un plano para crear objetos. Los métodos son funciones que se definen dentro de las clases y describen el comportamiento de los objetos.
 * Sintaxis: Java es sensible a mayúsculas y minúsculas. Cada línea de código en Java debe terminar con un punto y coma (;).
 
-3. Tipos de Datos Primitivos:
+## 3. Tipos de Datos Primitivos:
 1. Enteros: int, byte, short, long.
 1. Decimales: float, double.
 1. Caracteres: char para representar un solo carácter.
