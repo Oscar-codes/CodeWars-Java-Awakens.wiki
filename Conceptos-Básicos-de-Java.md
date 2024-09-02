@@ -8,6 +8,9 @@ Los conceptos básicos de Java son fundamentales para entender y desarrollar apl
 ## 2. Sintaxis Básica:
 * Clases y Métodos: En Java, todo el código se organiza dentro de clases. Una clase es como un plano para crear objetos. Los métodos son funciones que se definen dentro de las clases y describen el comportamiento de los objetos.
 * Sintaxis: Java es sensible a mayúsculas y minúsculas. Cada línea de código en Java debe terminar con un punto y coma (;).
+![image](https://github.com/user-attachments/assets/ea946921-eb7c-4a82-a02a-30c65fc6a236)
+
+Recurso Detallado: [Link](https://codegym.cc/es/groups/posts/es.484.sintaxis-de-java-una-breve-introduccion-al-lenguaje-de-programacion)
 
 ## 3. Tipos de Datos Primitivos:
 1. Enteros: int, byte, short, long.
