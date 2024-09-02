@@ -4,7 +4,7 @@
 
 ## Temas del Módulo 1 (Prácticos a Nivel de Código):
 
- * Conceptos Básicos de Java
+ *Conceptos Basicos de Java
  * Sintaxis, tipos de datos, variables, operadores, ciclos y decisiones.
  * Gestión de Memoria en Java
  * Pila vs. Montón, Garbage Collector, ciclo de vida de objetos.
